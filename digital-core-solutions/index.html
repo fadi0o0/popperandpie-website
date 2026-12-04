@@ -17,6 +17,143 @@
 @media(max-width:700px){html{scroll-padding-top:76px}.container{width:calc(100% - 30px)}.navrow{height:68px}.menuBtn{display:block}.nav{display:none;position:absolute;top:68px;left:0;right:0;padding:13px 20px 20px;background:#07172cf7;border-bottom:1px solid #ffffff18;flex-direction:column;align-items:stretch;gap:2px}.nav.open{display:flex}.nav a{padding:11px 10px;font-size:13px}.nav .navcta{text-align:center;margin-top:8px}.hero{padding:46px 0 55px}.heroGrid{grid-template-columns:1fr;gap:35px}.hero h1{font-size:clamp(39px,11vw,54px)}.heroCopy>p{font-size:14px}.heroVisual img{height:clamp(230px,65vw,340px)}.floatingCard{left:9px;bottom:12px;padding:11px 14px}.floatChip{right:8px;top:10px}.section{padding:68px 0}.sectionHead{margin-bottom:28px}.serviceGrid{grid-template-columns:1fr;gap:13px}.serviceCard{min-height:350px}.capability,.projectWrap{grid-template-columns:1fr;gap:30px}.capList{grid-template-columns:1fr 1fr}.capVisual img{height:280px}.capBadge{right:8px;bottom:8px}.projectVisual{margin-right:10px}.websiteFrame{height:260px}.phonePreview{width:112px;right:-10px;bottom:-15px}.phoneScreen{min-height:170px;padding:7px}.phoneImage{height:58px}.phoneLabels span{height:17px}.projectCopy h2{font-size:34px}.processGrid{grid-template-columns:1fr 1fr}.cta{padding-bottom:65px}.ctaPanel{padding:34px 24px}.footerGrid{grid-template-columns:1fr 1fr;gap:25px}.footIntro{grid-column:1/-1}.copyright{flex-direction:column;gap:8px}}
 @media(max-width:400px){.capList,.processGrid,.footerGrid{grid-template-columns:1fr}.footIntro{grid-column:auto}.heroActions .btn{flex:1}.heroMeta{gap:12px}.serviceCard{min-height:330px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition-duration:.01ms!important}}
+
+/* Digital Core Solutions — refined studio design */
+:root{
+ --bg:#f7f8fa;--bg2:#eef2f5;--panel:#ffffff;--panel2:#f1f4f7;
+ --white:#182635;--muted:#637282;--line:#dce3e9;
+ --blue:#315f84;--cyan:#a56b49;--gold:#b77950;
+ --shadow:0 18px 45px rgba(22,42,60,.09);--r:14px
+}
+body{background:var(--bg);color:#1c2b39;font-family:"DM Sans",Arial,sans-serif}
+.topline{height:3px;background:#315f84}
+.header{background:rgba(255,255,255,.96);border-bottom:1px solid #e3e8ed;backdrop-filter:blur(12px)}
+.brandmark{border-radius:9px;background:#234c6b;box-shadow:none}
+.brandname{color:#1c2d3c;letter-spacing:.045em}
+.brandname small{color:#788795}
+.nav{gap:27px}
+.nav a{color:#4c5c6b;font-size:12px;font-weight:600}
+.nav a:hover{color:#a45f3d}
+.nav .navcta{background:#234c6b;color:#fff;border-radius:8px;padding:12px 17px;box-shadow:none}
+.nav .navcta:hover{background:#183b56;color:#fff}
+.menuBtn{color:#234c6b;border-color:#d7e0e7;border-radius:8px}
+.hero{padding:82px 0 88px;background:#f0f3f5}
+.hero:after{display:none}
+.heroGrid{gap:65px}
+.eyebrow{color:#9c613f;letter-spacing:.14em;font-size:10px}
+.eyebrow:before{background:#b77a53;width:28px}
+.hero h1{color:#172a3a;font-size:clamp(42px,5vw,64px);letter-spacing:-.052em}
+.hero h1 span{color:#315f84}
+.heroCopy>p{color:#586979;font-size:15px}
+.btn{border-radius:8px;min-height:48px;padding:0 19px;font-size:12px;letter-spacing:.015em}
+.btn:hover{transform:translateY(-1px);box-shadow:0 7px 18px rgba(22,42,60,.12)}
+.btn.primary{background:#285577;color:#fff;box-shadow:none}
+.btn.primary:hover{background:#1e4563}
+.btn.secondary{border-color:#c9d4dd;background:#fff;color:#294a64}
+.heroMeta{gap:19px}
+.metaItem{color:#506171;font-size:10px;font-weight:600}
+.metaDot{width:6px;height:6px;background:#b77950;box-shadow:none}
+.heroVisual img{height:420px;border:0;border-radius:14px;box-shadow:0 18px 42px rgba(18,38,55,.14)}
+.visualFrame{border-radius:14px;box-shadow:inset 0 0 0 1px #fff8}
+.floatingCard{left:-22px;bottom:23px;padding:14px 17px;border:1px solid #e0e6eb;border-radius:10px;background:#fff;box-shadow:0 12px 28px rgba(21,40,56,.12);backdrop-filter:none}
+.floatingCard strong{color:#1d3345;font-size:15px}
+.floatingCard small{color:#72808d}
+.floatChip{right:-12px;top:20px;padding:10px 14px;background:#fff;color:#30495d;border:1px solid #e2e7eb;border-radius:9px;box-shadow:0 10px 24px rgba(21,40,56,.10);font-size:10px}
+.floatChip b{color:#a45f3d}
+.section{padding:88px 0;background:#fff}
+.section.alt{background:#f1f4f6}
+.sectionHead{margin-bottom:40px}
+.sectionHead h2{color:#1b2e3e;font-size:clamp(30px,3.7vw,42px);letter-spacing:-.045em}
+.sectionHead p{color:#637282;font-size:14px}
+.serviceGrid{gap:17px}
+.serviceCard{min-height:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid #e0e6eb;border-radius:13px;background:#fff;box-shadow:0 5px 18px rgba(21,40,56,.035);transition:transform .2s,border-color .2s,box-shadow .2s}
+.serviceCard:hover{transform:translateY(-3px);border-color:#b9cbd9;box-shadow:0 15px 32px rgba(21,40,56,.09)}
+.serviceCard img{position:relative;inset:auto;z-index:0;width:100%;height:174px;object-fit:cover;filter:saturate(.82) contrast(1.02);transition:transform .45s}
+.serviceCard:hover img{transform:scale(1.025)}
+.serviceCard:after{display:none}
+.serviceCardInner{position:relative;inset:auto;padding:21px 21px 23px;flex:1}
+.serviceNum{width:30px;height:30px;margin-bottom:13px;border-radius:7px;background:#eaf0f4;color:#315f84;box-shadow:none;font-size:10px}
+.serviceCard h3{color:#1f3445;font-size:18px;letter-spacing:-.025em;margin-bottom:9px}
+.serviceCard p{color:#637282;font-size:12px;line-height:1.75}
+.serviceCard .more{margin-top:14px;color:#98613f;font-size:10px;letter-spacing:.025em}
+.servicesNote{color:#74818e}
+.capCopy h2{color:#1c3041;letter-spacing:-.045em}
+.capCopy p{color:#637282}
+.capItem{background:#fff;border:1px solid #e0e6eb;border-radius:10px;padding:13px}
+.check{background:#eaf0f4;color:#315f84;border-radius:6px}
+.capItem b{color:#273b4b}
+.capItem small{color:#6c7b88}
+.capVisual{padding:11px;border-radius:15px;background:#e5ebef;border:1px solid #d9e1e7;box-shadow:0 15px 35px rgba(21,40,56,.08)}
+.capVisual img{border-radius:9px;filter:saturate(.86)}
+.capBadge{right:-10px;bottom:25px;border-radius:9px;box-shadow:0 9px 24px rgba(21,40,56,.12);font-size:10px}
+.capBadge strong{color:#315f84;font-size:17px}
+.project{background:#eaf0f4}
+.projectVisual{border:1px solid #d8e1e8;background:#fff;border-radius:15px;padding:10px;box-shadow:0 17px 40px rgba(21,40,56,.11)}
+.browserTop{height:29px}
+.browserTop i{background:#b8c5cf}
+.browserTop span{color:#778795}
+.websiteFrame{border:1px solid #e3e8ec;border-radius:8px}
+.phonePreview{border-color:#c5d2dc;border-radius:19px;background:#1d3549;box-shadow:0 15px 32px rgba(21,40,56,.2)}
+.phoneScreen{border-radius:12px;background:#f6f8fa}
+.phoneTop{color:#234c6b}
+.phoneBottom{background:#315f84}
+.projectCopy h2{color:#1b3042}
+.projectCopy>p{color:#617180}
+.projectTags span{border:1px solid #d5dfe6;border-radius:6px;color:#4f6272;background:#fff;font-size:10px}
+.projectMeta{color:#778593}
+.step{background:#fff;border:1px solid #e0e6eb;border-radius:11px;box-shadow:0 4px 13px rgba(21,40,56,.035)}
+.stepNo{color:#a66b49;font-size:24px}
+.step h3{color:#263b4c}
+.step p{color:#667684}
+.cta{padding-bottom:88px;background:#fff}
+.ctaPanel{padding:52px 55px;border-radius:15px;border:0;background:#1e3c55;box-shadow:0 18px 42px rgba(21,40,56,.12)}
+.ctaPanel:after{width:260px;height:260px;right:-100px;top:-145px;border-color:#ffffff18;box-shadow:0 0 0 30px #ffffff07,0 0 0 60px #ffffff04}
+.ctaPanel .eyebrow{color:#d3b095}
+.ctaPanel .eyebrow:before{background:#c28a64}
+.ctaPanel h2{color:#fff;letter-spacing:-.045em}
+.ctaPanel p{color:#c4d0da}
+.ctaPanel .btn.primary{background:#fff;color:#234c6b}
+.ctaPanel .btn.primary:hover{background:#f0f3f5}
+.footer{background:#142b3d;border-top:1px solid #263f51;padding:42px 0 19px}
+.footer .brandname{color:#fff}
+.footer .brandname small{color:#a9bac8}
+.footer .brandmark{background:#315f84}
+.footer h4{color:#fff}
+.footer a,.footer .footText{color:#b6c3ce}
+.footer a:hover{color:#e1b899}
+.footIntro p{color:#b6c3ce}
+.copyright{border-color:#ffffff20;color:#91a3b2}
+.reveal{transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+@media(max-width:980px){
+ .heroGrid{gap:38px}.heroVisual img{height:350px}
+ .serviceGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+ .header{background:rgba(255,255,255,.97)}
+ .nav{background:#fff;border-color:#e3e8ed;box-shadow:0 12px 24px rgba(21,40,56,.08)}
+ .nav a{color:#405466}
+ .nav .navcta{color:#fff}
+ .hero{padding:52px 0 57px}
+ .heroGrid{gap:30px}
+ .heroVisual img{height:clamp(230px,65vw,330px)}
+ .floatingCard{left:8px;bottom:10px}
+ .floatChip{right:8px;top:8px}
+ .section{padding:66px 0}
+ .serviceCard{min-height:0}
+ .serviceCard img{height:165px}
+ .serviceCardInner{padding:18px}
+ .capVisual{padding:9px}
+ .projectVisual{margin-right:8px}
+ .cta{padding-bottom:65px}
+ .ctaPanel{padding:35px 24px}
+ .footer{padding-top:34px}
+}
+@media(max-width:400px){
+ .serviceCard img{height:145px}
+ .serviceCardInner{padding:15px}
+ .serviceCard h3{font-size:16px}
+}
+
 </style>
 </head>
 <body>
