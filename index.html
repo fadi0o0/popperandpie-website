@@ -179,8 +179,6 @@ const cats=[['Regular Flavour Pizza','7 choices'],['Popper House Special','8 cho
 const menuCategoryGrid=document.getElementById('menuCategories');
 menuCategoryGrid.innerHTML=cats.map(c=>'<button class="menu-category-card" type="button" data-filter-cat="'+c[0]+'" aria-label="Browse '+c[0]+'"><img loading="lazy" src="'+imgs[c[0]]+'" alt="'+c[0]+' food category"><span class="menu-category-copy"><b>'+c[0]+'</b><small>'+c[1]+' · View category →</small></span></button>').join('');
 
-const grouped=
-
 const grouped={
 'Regular Flavour Pizza':[['Chicken Tikka','Small 599 · Medium 999 · Large 1,249 · XL 1,799'],['Fajita','Small 599 · Medium 999 · Large 1,249 · XL 1,799'],['Achari','Small 599 · Medium 999 · Large 1,249 · XL 1,799'],['Vegetable','Small 599 · Medium 999 · Large 1,249 · XL 1,799'],['Cheese Lover','Small 599 · Medium 999 · Large 1,249 · XL 1,799'],['Fajita Saceline','Small 599 · Medium 999 · Large 1,249 · XL 1,799'],['Hot & Spicy','Small 599 · Medium 999 · Large 1,249 · XL 1,799']],
 'Popper House Special':[['Popper Special','Small 699 · Medium 1,149 · Large 1,399 · XL 1,949'],['Kabab Crust','Small 699 · Medium 1,149 · Large 1,399 · XL 1,949'],['Stuff Crust','Small 699 · Medium 1,149 · Large 1,399 · XL 1,949'],['Double Decker','Small 699 · Medium 1,149 · Large 1,399 · XL 1,949'],['Crown Crust','Small 699 · Medium 1,149 · Large 1,399 · XL 1,949'],['Malai Boti','Small 699 · Medium 1,149 · Large 1,399 · XL 1,949'],['Bihari Kabab','Small 699 · Medium 1,149 · Large 1,399 · XL 1,949'],['Supreme Pizza','Small 699 · Medium 1,149 · Large 1,399 · XL 1,949']],
