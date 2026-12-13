@@ -34,18 +34,19 @@ jobs:
 
       - name: Check Firebase deployment credential
         env:
-          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_DIGITALCORESOLUTIONS }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_DIGITAL_CORE_SOLUTIONS }}
         shell: bash
         run: |
           if [[ -z "$FIREBASE_SERVICE_ACCOUNT" ]]; then
-            echo "::error::GitHub repository secret FIREBASE_SERVICE_ACCOUNT_DIGITALCORESOLUTIONS is missing. Add the dedicated Firebase Hosting deploy service-account JSON as this encrypted secret, then run this workflow again."
+            echo "::error::GitHub repository secret FIREBASE_SERVICE_ACCOUNT_DIGITAL_CORE_SOLUTIONS is missing. Add the dedicated Firebase Hosting deploy service-account JSON as this encrypted secret, then run this workflow again."
             exit 1
           fi
 
-      - name: Deploy only Firebase Hosting
+      - name: Deploy only the existing POPPER & PIE Hosting site
         uses: FirebaseExtended/action-hosting-deploy@v0
         with:
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_DIGITALCORESOLUTIONS }}
-          projectId: digitalcoresolutions
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_DIGITAL_CORE_SOLUTIONS }}
+          projectId: digital-core-solutions
+          target: popper-pie-website
           channelId: live
           entryPoint: .
