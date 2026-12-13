@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "target": "popper-pie-website",
     "public": ".",
     "ignore": [
       "firebase.json",
