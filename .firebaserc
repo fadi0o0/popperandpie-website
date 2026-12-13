@@ -1,5 +1,14 @@
 {
   "projects": {
-    "default": "digitalcoresolutions"
+    "default": "digital-core-solutions"
+  },
+  "targets": {
+    "digital-core-solutions": {
+      "hosting": {
+        "popper-pie-website": [
+          "digitalcoresolutions"
+        ]
+      }
+    }
   }
 }
