@@ -26,7 +26,7 @@ concurrency:
 jobs:
   deploy:
     name: Deploy static website to Firebase Hosting
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64, popper-pie-f]
     timeout-minutes: 15
     steps:
       - name: Checkout website
